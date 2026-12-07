@@ -8,7 +8,7 @@ DATA_DIR = ROOT / "data"
 RAW_DIR = DATA_DIR / "raw"
 PROCESSED_DIR = DATA_DIR / "processed"
 EXTERNAL_DIR = DATA_DIR / "external"
-REPORTS_DIR = ROOT / "reports"
+REPORTS_DIR = ROOT / "outputs"  # generated metrics and figures (not committed)
 FIGURES_DIR = REPORTS_DIR / "figures"
 
 KAGGLE_DATASET = "shashwatwork/web-page-phishing-detection-dataset"

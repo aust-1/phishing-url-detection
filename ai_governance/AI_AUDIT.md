@@ -1,7 +1,7 @@
 # AI_AUDIT
 
 Flaws we found in LLM outputs, how we found them and how we fixed them.
-Prompt numbers refer to PROMPT_LOG.md.
+Prompt numbers refer to [PROMPT_LOG.md](PROMPT_LOG.md). Module owners are listed in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
 
 | #   | Owner                      | Prompt | Flaw                                            | Type                |
 | --- | -------------------------- | ------ | ----------------------------------------------- | ------------------- |

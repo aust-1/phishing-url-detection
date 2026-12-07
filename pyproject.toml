@@ -13,6 +13,7 @@ dependencies = [
     "pandas>=2.2",
     "scikit-learn>=1.5",
     "matplotlib>=3.8",
+    "seaborn>=0.13",
     "requests>=2.31",
     "tldextract>=5.1",
     "lightgbm>=4.3",

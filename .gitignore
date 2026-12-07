@@ -13,11 +13,8 @@ dist/
 .ipynb_checkpoints/
 catboost_info/
 
-# Generated reports
-reports/figures/*
-!reports/figures/.gitkeep
-reports/*.csv
-reports/*.json
+# Generated metrics and figures
+outputs/
 
 # Secrets
 .env
